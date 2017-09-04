@@ -7,7 +7,7 @@ Như bạn đã biết được hệ thống điện ở Việt Nam không ổn 
  Khi điện áp không ổn định, dẫn đến những nguy hại đến các vật dụng bên trong văn phòng.Vậy làm như thế nào để có thể khắc phục những tình trạng trên, đây cũng chính là một vài lý do tại sao nên dùng máy ổn áp lioa lioa 10kva, ổn áplioa 15kva đồi với hộ gia đình mình ở trong những trường hợp này.
 Xem thêm: [Ổn áp Lioa 15kva chính hãng](https://lioastanda.vn/lioa-15kva-chuan-chinh-hang)
 
- ​https://bizweb.dktcdn.net/thumb/large/100/199/748/files/khi-chon-mua-on-ap-lioa-10kva-chu-y-nhung-viec-sau.jpg?v=1504532355142
+https://bizweb.dktcdn.net/thumb/large/100/199/748/files/khi-chon-mua-on-ap-lioa-10kva-chu-y-nhung-viec-sau.jpg?v=1504532355142
 
 Ảnh: Ổn áp Lioa 10KVA dải 50V-250V 
 
