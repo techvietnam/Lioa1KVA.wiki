@@ -1,0 +1,12 @@
+Nên mua máy biến áp Standa hay máy[ ổn áp Standa](https://standavietnam.vn/)?
+Hiện tại, có nhiều khách hàng khi gọi điện đến hotline tư vấn bán hàng của Tổng kho Standa thường hỏi rằng: Nên mua máy biến áp Standa hay máy ổn áp Standa?
+Bài viết này sẽ cung cấp thêm cho các bạn một số thông tin về máy biến áp và máy ổn áp. Và sẽ cho các bạn lời khuyên nên mua máy biến áp Standa hay máy ổn áp Standa…
+      Hiện nay tại Việt Nam có rất nhiều doanh nghiệp FDI hoạt động trong các khu công nghiệp trải dài từ Bắc vào Nam. Trong các nhà máy, xưởng sản xuất FDI phần lớn sử dụng hệ thống máy móc 3 pha nhập khẩu từ nước ngoài, cụ thể từ những quốc gia như Mỹ, Nhật Bản, Đài Loan… Do tiêu chuẩn về điện áp giữa Việt Nam và các nước nói trên khác nhau, vì vậy muốn sử dụng được bắt buộc sẽ phải dùng thêm thiết bị đổi nguồn. Thiết bị đó là máy [ổn áp](https://standavietnam.vn/on-ap-standa-10kva-mot-pha) hoặc máy biến áp.
+Máy biến áp Standa chính hãng là gì?
+      Máy biến áp nói chung: là thiết bị truyền dẫn năng lượng hoặc tín hiệu điện xoay chiều giữa các mạch điện thông qua cảm ứng điện từ. Máy biến áp có một cuộn sơ cấp và một hay nhiều cuộn thứ cấp liên kết qua trường điện từ. Khi đưa dòng điện với điện áp xác định vào cuộn sơ cấp sẽ tạo ra trường điện từ. Theo định luật cảm ứng Faraday trường điện từ tạo ra dòng điện cảm ứng ở các cuộn thứ cấp.
+Các cuộn sơ cấp và thứ cấp có thể cách ly hay nối với nhau về điện, hoặc dùng chung vòng dây như trong biến áp tự ngẫu. Tỷ số điện áp trên cuộn thứ cấp với điện áp trên cuộn sơ cấp tỷ lệ với số vòng quấn, và gọi là tỷ số biến áp. Khi tỷ số này >1 thì gọi là tăng thế, ngược lại <1 thì gọi là hạ thế.
+Máy biến áp có chức năng chuyển đổi hiệu điện thế (điện áp) đúng với giá trị mong muốn.
+Máy biến áp Standa chính hãng: là sản phẩm được sản xuất tại Công ty Cổ phần Standa Việt Nam, được sản xuất 100% bằng dây đồng nên dẫn điện tốt và có tuổi thọ cao (khác với các dòng biến áp khác làm bằng dây nhôm dẫn điện không tốt và tuổi thọ không cao).
+Biến áp Standa 1 pha chính hãng: có điện áp vào là 220V - điện áp ra là 110V và 100V.
+Biến áp Standa 3 pha chính hãng: có điện áp vào là 380V/ 3 pha – điện áp ra là 220V / 3 pha và 200V / 3 pha. Khách hàng muốn có điện áp ra khác thì có thể đặt hàng để được sản xuất riêng.
+Sản phẩm biến áp Standa chính hãng khi mua tại Tổng kho Standa sẽ được miễn phí vận chuyển và bảo hành 4 năm.
