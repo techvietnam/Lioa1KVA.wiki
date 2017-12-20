@@ -1,0 +1,47 @@
+<h2><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><b><span style="color:#000000;">Các tính năng ưu việt của ổn áp Standa-Sư vượt chội về chất lượng và tính năng bền bỉ</span></b></span></span></h2>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><a href="https://standavietnam.vn/" target="_blank"><span style="color:#2980b9;"><strong>Ổn áp Standa</strong></span></a><span style="color:#000000;"> là thương hiệu <em>ổn áp</em> xuất hiện trên thị trường không lâu nhưng đã nhanh chóng chiếm được niềm tin của khách hàng bởi những tính năng ưu việt và chất lượng tuyệt vời. Nhiều khách hàng còn băn khoăn tính năng của <em>ổn áp</em> là gì, <em>ổn áp</em> có tác dụng ra sao đối với các thiết bị điện, cùng chúng tôi tìm hiểu sâu hơn về <em>ổn áp Standa</em> qua bài viết dưới đây.</span></span></span></p>
+<ol>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Bảo vệ quá tải</span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Bảo vệ quá áp</span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Tự động reset về 0V</span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Tự động có điện khi hết sự cố</span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Lõi đồng 100%</span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Máy chạy êm</span></span></span></li></ol>
+<p style="text-align: center;"><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><img data-thumb="grande" original-height="600" original-width="600" src="//bizweb.dktcdn.net/thumb/grande/100/199/748/files/cac-tinh-nang-uu-viet-cua-on-ap-standa-1.jpg?v=1494575781101" /></span></span></span></p>
+<p style="text-align: center;"><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Model ổn áp standa 10kva dải rộng 50v-250v</span></span></span></p>
+<h2><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><strong>Tính năng ổn định điện áp</strong></span></span></span></h2>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Đây là tính năng chính của ổn áp<i>. <strong>Ổn áp Standa</strong></i> là một thiết bị không sinh ra điện mà có nhiệm vụ ổn định điện áp, từ đó cấp điện cho các thiết bị điện khác như điều hòa, tivi, máy móc sản xuất...ở quy mô gia đình hoặc nhà máy, xưởng sản xuất.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><strong>Ổn áp Standa</strong> là ổn áp xoay chiều, sử dụng ở lưới điện xoay chiều tần số 50/60HZ. Điện đầu ra của ổn áp Standa là 220v đối với loại <em><strong>ổn áp 1 pha</strong></em> hoặc 220v/380v đối với loại <strong>ổn áp 3 pha</strong>.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Do điện áp ở nhiều khu vực luôn trong tình trạng không ổn định, có nơi điện áp thấp nhất có khi xuống đến mức 50V (1 pha) &nbsp;hoặc 260V (3 pha) nên các thiết bị điện sử dụng lưới điện này sẽ bị ảnh hưởng rất lớn, không hoạt động được hoặc hoạt động không đúng công suất và lâu dài sẽ bị hỏng.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Khi trang bị <em><strong>ổn áp Standa</strong></em>, điện áp đầu ra luôn ổn định ở mức 220v – 1 pha (hoặc 220v/380v đối với lưới điện 3 pha) giúp các thiết bị điện hoạt động hiệu quả và tăng tuổi thọ.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Do điện áp ở các khu vực khác nhau nên <em>Standa</em> đưa ra thị trường các dòng sản phẩm khác nhau để người tiêu dùng có những lựa chọn phù hợp.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Dòng ổn áp 1 pha &nbsp;Standa có các dải điện:<br />
+• Dải hẹp: từ 150V – 250V<br />
+• Dải trung bình: từ 90V- 250V<br />
+• Dải rộng: từ 50V- 250V<br />
+Dòng ổn áp 3 pha Standa có các dải điện:<br />
+• Dải hẹp: từ 330V – 430V<br />
+• Dải trung bình: từ 300V – 430V<br />
+• Dải rộng: từ 260V – 430V</span></span></span></p>
+<h2><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><b>Tính năng tự động bảo vệ quá dòng bằng aptomat</b></span></span></span></h2>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Aptomat được trang bị trong <i>ổn áp Standa</i> sẽ ngắt để cắt mạch điện khi quá tải (quá dòng điện) tránh gây ra chập cháy, hỏa hoạn.<br />
+Tự động bảo vệ quá áp bằng mạch điện tử thông minh<br />
+Hệ thống tự động bảo vệ quá áp bằng mạch điện tử thông minh của ổn áp Standa sẽ tự động cắt điện khi có sự cố làm điện đầu ra quá cao, bảo vệ tối ưu các thiết bị điện, máy móc. Ổn áp Standa sẽ tự động đóng điện trở lại khi hết sự cố.</span></span></span><br />
+&nbsp;</p>
+<h2><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><b>Hệ thống auto-reset chống sốc điện</b></span></span></span></h2>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><strong><i>Ổn áp Standa</i> </strong>được trang bị khả năng auto-reset, tự động đưa chổi than về vị trí an toàn khi mất điện để chống sốc điện cho tải khi có điện trở lại.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Khi điện vào thấp mà mất điện <em>ổn áp Standa</em> luôn đưa được chổi than về vị trí điện cao nhất ngay cả khi điện áp vào chỉ còn 80V. Trường hợp này giúp cho<em> ổn áp Standa</em> bảo vệ các thiết bị điện được an toàn tuyệt đối vì khi mất điện thường điện yếu nhưng khi có điện trở lại điện thường cao (dễ gây sốc điện).</span></span></span><br />
+&nbsp;</p>
+<h2><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><b>Tự động đóng điện trở lại khi hết sự cố</b></span></span></span></h2>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><strong><i>Ổn áp Standa</i></strong> tự động đóng điện trở lại khi hết sự cố, tính năng của ổn áp này tỏ ra đặc biệt hữu ích khi sự cố xảy ra vào ban đêm hoặc khi không có người ở nhà. Tự động đóng điện hạn chế tối đa gián đoạn cấp điện cho các thiết bị cần điện liên tục như tủ lạnh, điều hòa, máy tính ở phòng data center...</span></span></span></p>
+<p>&nbsp;</p>
+<p style="text-align: center;"><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;"><img data-thumb="grande" original-height="445" original-width="560" src="//bizweb.dktcdn.net/thumb/grande/100/199/748/files/cac-tinh-nang-uu-viet-cua-on-ap-standa.jpg?v=1494575902149" /></span></span></span></p>
+<p style="text-align: center;"><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Model máy và vỏ giấy chính hãng</span></span></span></p>
+<p>&nbsp;</p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Để có được </span><a href="https://standavietnam.vn/cac-tinh-nang-uu-viet-cua-on-ap-standa" target="_blank"><span style="color:#2980b9;"><strong>các tính năng ưu việt trên&nbsp;ổn áp Standa </strong></span></a><span style="color:#000000;">được sản xuất trên dây chuyền máy móc hiện đại, nguyên vật liệu và thiết bị ngoại nhập, chất lượng cao, tiêu chuẩn quản lý chất lượng quốc tế.</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#000000;">Hiện nay trên thị trường địa chỉ cung cấp ổn áp Standa uy tín, chất lượng nhất là <b><i>Công ty Cổ phần Standa Việt Nam - standavietnam.vn</i></b>. Mọi chi tiết xin liên hệ:</span></span></span></p>
+<p><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#ff0000;">Mọi thông tin chi tiết xin vui lòng liên hệ:</span></span></span></p>
+<ul>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#ff0000;"><b>LIOA và STANDA chính hãng giá gốc!</b></span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#ff0000;"><b>629 Phúc Diễn - Nam Từ Liêm - Hà Nội</b></span></span></span></li>
+<li><span style="font-family:Verdana,Geneva,sans-serif;"><span style="font-size:16px;"><span style="color:#ff0000;"><b>0974.642.249 vietnamstanda@gmail.com</b></span></span></span></li></ul>
