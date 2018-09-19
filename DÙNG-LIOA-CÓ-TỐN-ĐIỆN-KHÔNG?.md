@@ -1,0 +1,43 @@
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;"><span style="color: #ff0000;"><a style="color: #ff0000;" href="https://lioastanda.com/dung-lioa-co-ton-dien-khong/"><strong>Dùng lioa có tốn điện không</strong></a></span>. Dùng ổn áp có tốn điện và có nên dùng ổn áp không. Theo tìm hiểu của công ty lioa chúng tôi. Thì có khoảng 6% khách hàng trước khi mua ổn áp lioa. Sẽ đi tìm hiểu xem là dùng lioa có tốn điện không. Hay đại loại như tại sao phải dùng ổn áp. Điện yếu có nên dùng ổn áp không.</span>
+<blockquote><span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">Xem thêm <span style="color: #ff0000;"><a style="color: #ff0000;" href="https://lioastanda.com/dung-on-ap-lioa-co-ton-dien-khong/"><strong>Dùng ổn áp Lioa có tốn điện không</strong></a></span> tại đây nhé.</span></blockquote>
+[caption id="attachment_4739" align="aligncenter" width="543"]<img class="wp-image-4739" src="https://lioastanda.com/wp-content/uploads/2018/09/dung-lioa-co-ton-dien-khong.jpg" alt="" width="543" height="725" /> <span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">                                  DÙNG LIOA CÓ TỐN ĐIỆN KHÔNG</span>[/caption]
+
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">Tất nhiên rồi nếu điện nhà bạn bị yếu. Điều hòa không mát, quạt chạy lờ đờ. Bóng đèn tối, nấu cơm không chín. Đó là những biểu hiện của hệ thống điện bị yếu. Chắc chắn là bạn cần mua ngay cho gia đình mình một chiếc ổn áp rồi.</span>
+
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">Và điều bạn quan tâm trước khi mua ổn áp là:</span>
+<h2><span style="font-size: 16px;"><strong><span style="color: #ff0000; font-family: verdana, geneva, sans-serif;">Tốn điện khi dùng ổn áp.</span></strong></span></h2>
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">Đúng vậy nếu gia đình bạn sử dụng thêm ổn áp. Thì chắc chắn một điều là sẽ tốn điện hơn khi không dùng. Nhưng bạn đừng có mà nghĩ là cái ổn áp áp nó ăn điện nhà bạn. Mà đó chỉ là công suất thật khi các thiết bị sử dụng điện hoạt động hết 100% công suất mà thôi.</span>
+
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">Ví dụ để bạn hiểu nhé.</span>
+
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">1 ấm điện có công suất là 2000w. Nếu điện yếu còn 110v thì công suất của ấm điện chỉ còn là 1000w mà thôi. Sau khi có ổn áp vào chiếc ấm điện sẽ hoạt động đủ công suất. Vậy thì điện nhà bạn sẽ tốn hơn rồi đúng không ạ.</span>
+
+[caption id="attachment_4734" align="aligncenter" width="497"]<img class="wp-image-4734" src="https://lioastanda.com/wp-content/uploads/2018/09/dung-lioa-co-ton-dien-khong-am-dien-2000w.jpg" alt="" width="497" height="491" /> <span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">          DÙNG LIOA CÓ TỐN ĐIỆN KHÔNG ẤM ĐIỆN 2000W</span>[/caption]
+
+<div class="e2BEnf">
+<p role="heading" aria-level="2"><span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Chiếc ấm điện 2000w này chỉ là một ví dụ nhỏ mà thôi. Trong gia đình bạn có vô số các thiết bị sử dụng điện năng như vậy. Có thể kể sơ sơ ra như điều hòa, tivi, quạt, bóng đèn, lò vi sóng..vvvvv...</span></p>
+<p role="heading" aria-level="2"><span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Vậy chúng ta có thể kết luận là dùng ổn áp có tốn điện. Nhưng đó là điện năng tốn thêm do các thiết bị sử dụng đủ điện 220v. Chức không phải ổn ắp ăn điện như bạn nghĩ đâu nhé.</span></p>
+
+<h2 role="heading" aria-level="2"><span style="color: #ff0000; font-size: 16px;"><strong><span style="font-family: verdana, geneva, sans-serif;">Có nên dùng ổn áp không.</span></strong></span></h2>
+<span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Lại thêm 1 câu hỏi nữa có nên dùng ổn áp không. Theo bạn thì có nên dùng không. Nếu điện của gia đình bạn không yếu. Thì có thẻ căn nhắc nên dùng hay không. Còn nếu điện yếu dưới 220v thì nên lắp ổn áp. Vì nếu bạn tiếc tiền thì các đồ điện trong gia đình bạn sẽ nhanh hỏng hơn. Việc bạn tiếc tiền mua 1 chiếc ổn áp. Nhưng các thiết bị điện sẽ nhanh hỏng hơn. Thì vấn đề tiết kiệm đấy cũng không có nghĩa lia gì đâu.</span>
+
+<span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #0000ff;">XEM THÊM <span style="color: #ff0000;"><a style="color: #ff0000;" href="https://lioastanda.com/doi-nguon-lioa/"><strong>ĐỔI NGUỒN LIOA</strong></a></span> Ở ĐÂY.</span>
+
+[caption id="attachment_4736" align="aligncenter" width="480"]<img class="wp-image-4736 size-full" src="https://lioastanda.com/wp-content/uploads/2018/09/dung-lioa-co-ton-dien-khong-co-nen-dung-on-ap-khong.jpg" alt="" width="480" height="480" /> <span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">DÙNG LIOA CÓ TỐN ĐIỆN KHÔNG CÓ NÊN DÙNG ỔN ÁP KHÔNG?</span>[/caption]
+<p role="heading" aria-level="2"><span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Nếu bạn tinh ý một chút sẽ thấy hầu hết các thiết bị điện trong nhà. Đều có ghi sẵn các thông số như 220V/50W. Hay 60hz/220v/650w. Đó không phải là những từ ngữ vô nghĩa. Mà đó là các thông số để thiết bị đó sử dụng được 100% công suất. Và đương nhiên nó cũng là yêu cầu tối thiểu để đảm bảo độ bền và độ an toàn cho thiết bị.</span></p>
+<p role="heading" aria-level="2"><span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Vậy là theo mình thì gia đình nên có ổn áp để bảo vệ thiết bị điện trong nhà. Tránh những sự cố hỏng vặt gây mất chi phí thay đồ điện mới. Vậy còn những gia đình có điện yếu thì có nên dùng ổn áp không? Theo bạn thì sao?</span></p>
+
+<h2 role="heading" aria-level="2"><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 16px; color: #ff0000;">Điện yếu có nên dùng ổn áp.</span></strong></h2>
+<span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Chắc chắn nhiều bạn bảo câu này hỏi hơi thừa phải không ạ. Nếu điện yếu thì tất nhiên là cần sử dụng ổn áp rồi. Nhưng ở đây còn một vấn đề nữa mà bạn nên quan tâm. Đó là không phải ai cũng có đủ tài chính để sắm thêm chiếc ổn áp. Nhưng điều quan trong hơn đó là hệ thống dây dẫn đầu vào có đủ lớn không.</span>
+
+<span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Vì nếu hệ thống dây dẫn quá bé. Thì việc bạn dùng ổn áp cũng không được. Vì nó sẽ sảy ra hiện tượng sụt áp trên đường dây. Và nếu đã trót mua ổn áp về rồi mà không dùng được. Thì bạn nên đọc và tham khảo kĩ bài viết này của mình nhé.</span>
+
+[caption id="attachment_4737" align="aligncenter" width="592"]<img class="wp-image-4737" src="https://lioastanda.com/wp-content/uploads/2018/09/dung-lioa-co-ton-dien-khong-dien-yeu-co-nen-dung-on-ap-khong.jpg" alt="" width="592" height="359" /> <span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">    DÙNG LIOA CÓ TỐN ĐIỆN KHÔNG ĐIỆN YẾU CÓ NÊN DÙNG ỔN ÁP?</span>[/caption]
+
+<span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Vâng đó chính là câu hỏi của nhiều khách hàng. Sau khi thấy điện nhà mình yếu. Đi mua ổn áp về nhưng không sử dụng được đành bỏ không đó rất lãng phí. Nếu xem lại đường dây mà bé quá. Bạn nên thay đường dây trước đã nhé.</span>
+
+<span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Vấn đề thứ 2 cần cân đối đó là. Lượng thiết bị sử dụng điện nhà bạn có nhiều không. Có thường xuyên sử dụng không. Nếu gia đình bạn chỉ có việc cắm cơm là cần điện khỏe. Không sử dụng các đồ điện như điều hòa, lò vi sóng,. Thì cũng không cần mua ổn áp. Vì bạn có thể cắm cơm sớm hơn. Tránh cái giờ cao điểm điện yếu ra. Việc này sẽ giúp bạn tiết kiệm chi phí. Mà điều quan trọng hơn là không bị ảnh hưởng bởi điện yếu nhé.</span>
+<p style="text-align: center;"><span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;">Rút gọn lại là điện yếu có nên dùng ổn áp. Những cùng tùy trường hợp nhé bạn.</span></p>
+<p class="med dPAwzb" role="heading" aria-level="2"><span style="font-family: verdana, geneva, sans-serif; color: #0000ff; font-size: 16px;"><em>Các tìm kiếm liên quan đến dùng lioa có tốn điện không: tại sao phải dùng ổn áp, ổn áp lioa, giá ổn áp lioa, ổn áp nào tốt nhất hiện nay, ổn áp ruler có tốt không.</em></span></p>
+
+</div>
